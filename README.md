@@ -48,12 +48,12 @@ Total: **108,972** lines of code across **248** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 24 | 1 | 0 | 0 | 14 |
-| last60d | 2026-10-01 | 2 | 43 | 1 | 1 | 0 | 47 |
-| 90d | 2026-09-01 | 2 | 46 | 1 | 1 | 0 | 50 |
-| last180d | 2026-06-03 | 2 | 50 | 1 | 5 | 0 | 55 |
-| 360d | 2025-12-05 | 3 | 90 | 1 | 13 | 0 | 114 |
-| last720d | 2024-12-10 | 11 | 118 | 1 | 51 | 0 | 306 |
+| 30d | 2026-11-01 | 2 | 24 | 1 | 0 | 0 | 14 |
+| last60d | 2026-10-02 | 2 | 43 | 1 | 1 | 0 | 47 |
+| 90d | 2026-09-02 | 2 | 46 | 1 | 1 | 0 | 50 |
+| last180d | 2026-06-04 | 2 | 50 | 1 | 5 | 0 | 55 |
+| 360d | 2025-12-06 | 3 | 90 | 1 | 13 | 0 | 114 |
+| last720d | 2024-12-11 | 11 | 118 | 1 | 51 | 0 | 306 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for wrkflw lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:15:29Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:32:03Z._
