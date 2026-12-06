@@ -2,8 +2,8 @@
   srcname: wrkflw
   binname: wrkflw
   visiblename: wrkflw
-  version: 0.8.0
-  origversion: 0.8.0-2
+  version: 0.9.0
+  origversion: 0.9.0-1
   status: newest
   summary: validate and execute GitHub Actions workflows locally
   maintainers:
@@ -15,8 +15,8 @@
   srcname: wrkflw-bin
   binname: wrkflw-bin
   visiblename: wrkflw-bin
-  version: 0.8.0
-  origversion: 0.8.0-1
+  version: 0.9.0
+  origversion: 0.9.0-1
   status: newest
   summary: Validate and execute GitHub Actions workflows locally
   maintainers:
@@ -38,7 +38,7 @@
 - repo: homebrew
   srcname: wrkflw
   visiblename: wrkflw
-  version: 0.8.0
+  version: 0.9.0
   origversion: null
   status: newest
   summary: Validate and execute GitHub Actions workflows locally
@@ -79,7 +79,20 @@
   visiblename: wrkflw
   version: 0.8.0
   origversion: null
-  status: newest
+  status: outdated
+  summary: Validate and execute GitHub Actions workflows locally
+  maintainers:
+    - da157@voidq.com
+    - frandres00@gmail.com
+    - tebriel@frodux.in
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: wrkflw
+  visiblename: wrkflw
+  version: 0.8.0
+  origversion: null
+  status: outdated
   summary: Validate and execute GitHub Actions workflows locally
   maintainers:
     - da157@voidq.com
@@ -92,7 +105,7 @@
   visiblename: wrkflw
   version: 0.8.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Validate and execute GitHub Actions workflows locally
   maintainers:
     - da157@voidq.com
