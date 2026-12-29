@@ -38,7 +38,7 @@ Total: **108,972** lines of code across **248** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,378 · **Forks**: 69 · **Open issues**: 53 · **Contributors**: 10
+- **Stars**: 3,376 · **Forks**: 69 · **Open issues**: 53 · **Contributors**: 10
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **108,972** lines of code across **248** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 2 | 0 | 2 | 0 |
-| last60d | 2026-10-29 | 2 | 43 | 2 | 0 | 2 | 21 |
-| 90d | 2026-09-29 | 2 | 43 | 2 | 1 | 2 | 47 |
-| last180d | 2026-07-01 | 2 | 49 | 2 | 4 | 2 | 50 |
-| 360d | 2026-01-02 | 3 | 90 | 2 | 13 | 2 | 114 |
-| last720d | 2025-01-07 | 11 | 118 | 2 | 51 | 2 | 306 |
+| 30d | 2026-11-29 | 0 | 0 | 2 | 0 | 2 | 0 |
+| last60d | 2026-10-30 | 2 | 35 | 2 | 0 | 2 | 21 |
+| 90d | 2026-09-30 | 2 | 43 | 2 | 1 | 2 | 47 |
+| last180d | 2026-07-02 | 2 | 49 | 2 | 4 | 2 | 50 |
+| 360d | 2026-01-03 | 3 | 90 | 2 | 13 | 2 | 114 |
+| last720d | 2025-01-08 | 11 | 118 | 2 | 51 | 2 | 306 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for wrkflw lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:43:23Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:48:55Z._
