@@ -48,12 +48,12 @@ x install wrkflw
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 2 | 0 | 2 | 0 |
-| last60d | 2026-10-30 | 2 | 35 | 2 | 0 | 2 | 21 |
-| 90d | 2026-09-30 | 2 | 43 | 2 | 1 | 2 | 47 |
-| last180d | 2026-07-02 | 2 | 49 | 2 | 4 | 2 | 50 |
-| 360d | 2026-01-03 | 3 | 90 | 2 | 13 | 2 | 114 |
-| last720d | 2025-01-08 | 11 | 118 | 2 | 51 | 2 | 306 |
+| 30d | 2026-11-30 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last60d | 2026-10-31 | 2 | 24 | 2 | 0 | 2 | 21 |
+| 90d | 2026-10-01 | 2 | 43 | 2 | 1 | 2 | 47 |
+| last180d | 2026-07-03 | 2 | 49 | 2 | 4 | 2 | 50 |
+| 360d | 2026-01-04 | 3 | 90 | 2 | 13 | 2 | 114 |
+| last720d | 2025-01-09 | 11 | 118 | 2 | 51 | 2 | 306 |
 
 ## Release 资产
 
@@ -67,6 +67,15 @@ x install wrkflw
 | [wrkflw-x86_64-unknown-linux-gnu.tar.gz](https://github.com/bahdotsh/wrkflw/releases/download/v0.9.0/wrkflw-x86_64-unknown-linux-gnu.tar.gz) | 7.8 MiB | `native/linux/x64/glibc` |
 | [wrkflw-x86_64-unknown-linux-musl.tar.gz](https://github.com/bahdotsh/wrkflw/releases/download/v0.9.0/wrkflw-x86_64-unknown-linux-musl.tar.gz) | 7.9 MiB | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/wrkflw) 上共有 **13** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.9.0` | ✅ latest |
+| Nix unstable | `0.8.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 wrkflw 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `wrkflw` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -76,4 +85,4 @@ wrkflw 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:48:56Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:32:40Z._
