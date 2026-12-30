@@ -113,3 +113,40 @@
     - tebriel@frodux.in
   licenses:
     - MIT
+- repo: vaur
+  srcname: wrkflw
+  binname: wrkflw
+  visiblename: wrkflw
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  summary: validate and execute GitHub Actions workflows locally
+  maintainers:
+    - alerque@aur
+    - orhun@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: wrkflw-bin
+  binname: wrkflw-bin
+  visiblename: wrkflw-bin
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  summary: Validate and execute GitHub Actions workflows locally
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: wrkflw-git
+  binname: wrkflw-git
+  visiblename: wrkflw-git
+  version: 0.8.0.r3.g2f2892b
+  origversion: 0.8.0.r3.g2f2892b-1
+  status: rolling
+  summary: Validate and Run GitHub Actions locally.
+  maintainers:
+    - anelgarhy@aur
+  licenses:
+    - MIT
